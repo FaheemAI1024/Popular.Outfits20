@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Cart — Popular_Outfits</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/workspaces/Popular.Outfits20/ assets/css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner container">
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <a class="logo" href="index.html">Popular<span>_Outfits</span></a>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="index.html#categories">Categories</a>
+      <a href="about.html">About</a>
+      <a href="about.html#contact">Contact</a>
+    </nav>
+    <form class="header-search" id="headerSearch" role="search">
+      <input type="search" id="headerSearchInput" placeholder="Search products…" aria-label="Search products">
+      <button type="submit" aria-label="Search">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      </button>
+    </form>
+    <div class="header-actions">
+      <a href="#" class="icon-btn" id="wishBtn" title="Wishlist" aria-label="Wishlist">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.6-7 9-7 9z"/></svg>
+        <span class="badge" id="wishCount">0</span>
+      </a>
+      <a href="cart.html" class="icon-btn" title="Cart" aria-label="Cart">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M6 6h15l-1.6 9.5H7.4z"/><path d="M6 6L5 3H2"/><circle cx="9.5" cy="19.5" r="1.3"/><circle cx="18" cy="19.5" r="1.3"/></svg>
+        <span class="badge" id="cartCount">0</span>
+      </a>
+      <button class="btn btn-ghost btn-sm" type="button">Login / Register</button>
+    </div>
+  </div>
+</header>
+
+<main class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2>Your Shopping Cart</h2>
+      <p>Review your items before checkout.</p>
+    </div>
+
+    <div id="cartEmpty" class="empty-state" style="display:none">
+      <h3>Your cart is empty</h3>
+      <p>Add a few pieces from the collection to get started.</p>
+      <a class="btn btn-primary" href="shop.html">Continue Shopping</a>
+    </div>
+
+    <div class="cart-layout" id="cartLayout" style="display:none">
+      <div class="cart-list" id="cartList"></div>
+
+      <aside class="summary">
+        <h3>Order Summary</h3>
+        <div class="summary-row"><span>Subtotal</span><span id="sumSubtotal">$0.00</span></div>
+        <div class="summary-row"><span>Shipping</span><span id="sumShipping">$0.00</span></div>
+        <div class="summary-row"><span>Estimated tax</span><span>Calculated at checkout</span></div>
+        <div class="summary-row total"><span>Total</span><span id="sumTotal">$0.00</span></div>
+
+        <a href="checkout.html" class="btn btn-primary btn-block">Proceed to Checkout</a>
+        <a href="shop.html" class="btn btn-outline btn-block" style="margin-top:10px">Continue Shopping</a>
+        <p class="summary-note">Free shipping on orders over $150.</p>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <span class="footer-logo">Popular<span>_Outfits</span></span>
+        <p>Premium garments for men, women and kids. Designed for everyday wear, built to last beyond the season.</p>
+        <div class="socials"><a href="#">f</a><a href="#">ig</a><a href="#">x</a><a href="#">p</a></div>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="shop.html">All Products</a></li>
+          <li><a href="shop.html?cat=Men%27s%20Clothing">Men's Clothing</a></li>
+          <li><a href="shop.html?cat=Women%27s%20Clothing">Women's Clothing</a></li>
+          <li><a href="shop.html?cat=Accessories">Accessories</a></li>
+          <li><a href="shop.html?cat=Kids%27%20Clothing">Kids' Clothing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Customer Support</h4>
+        <ul>
+          <li><a href="about.html#contact">Contact Us</a></li>
+          <li><a href="about.html">Shipping Info</a></li>
+          <li><a href="about.html">Returns Policy</a></li>
+          <li><a href="about.html">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="about.html">Privacy Policy</a></li>
+          <li><a href="about.html">Terms &amp; Conditions</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Popular_Outfits. All rights reserved.</span>
+      <span>Demo storefront · Static site · No real transactions</span>
+    </div>
+  </div>
+</footer>
+
+
+<script src="/workspaces/Popular.Outfits20/ assets/js/data.js"></script>
+<script src="/workspaces/Popular.Outfits20/ assets/js/app.js"></script>
+<script>
+/* =========================================================
+   Cart page
+   ========================================================= */
+
+const cartList = document.getElementById('cartList');
+const cartEmpty = document.getElementById('cartEmpty');
+const cartLayout = document.getElementById('cartLayout');
+
+const FREE_SHIPPING_THRESHOLD = 150;
+const FLAT_SHIPPING = 8;
+
+function renderCart() {
+  const cart = getCart();
+
+  if (!cart.length) {
+    cartEmpty.style.display = 'block';
+    cartLayout.style.display = 'none';
+    return;
+  }
+
+  cartEmpty.style.display = 'none';
+  cartLayout.style.display = 'grid';
+
+  cartList.innerHTML = cart.map(item => `
+    <div class="cart-row" data-key="${item.key}">
+      <img src="${item.image}" alt="${item.name}">
+      <div>
+        <h4><a href="product.html?id=${item.id}">${item.name}</a></h4>
+        <div class="meta">Size: ${item.size} · Colour: ${item.color}</div>
+        <div class="meta">${money(item.price)} each</div>
+      </div>
+      <div class="qty-mini">
+        <button type="button" data-action="minus" aria-label="Decrease">−</button>
+        <span>${item.qty}</span>
+        <button type="button" data-action="plus" aria-label="Increase">+</button>
+      </div>
+      <div class="line-price">${money(item.price * item.qty)}</div>
+      <button type="button" class="remove-btn" data-action="remove" aria-label="Remove item">✕</button>
+    </div>
+  `).join('');
+
+  updateTotals();
+}
+
+function updateTotals() {
+  const subtotal = cartSubtotal();
+  const shipping = subtotal >= FREE_SHIPPING_THRESHOLD || subtotal === 0 ? 0 : FLAT_SHIPPING;
+  const total = subtotal + shipping;
+
+  document.getElementById('sumSubtotal').textContent = money(subtotal);
+  document.getElementById('sumShipping').textContent = shipping === 0 ? 'Free' : money(shipping);
+  document.getElementById('sumTotal').textContent = money(total);
+}
+
+/* ---------- Row actions (event delegation) ---------- */
+cartList.addEventListener('click', e => {
+  const btn = e.target.closest('button[data-action]');
+  if (!btn) return;
+
+  const row = btn.closest('.cart-row');
+  const key = row.dataset.key;
+  const action = btn.dataset.action;
+
+  if (action === 'plus') {
+    updateCartQty(key, 1);
+    renderCart();
+  } else if (action === 'minus') {
+    updateCartQty(key, -1);
+    renderCart();
+  } else if (action === 'remove') {
+    removeCartItem(key);
+    renderCart();
+  }
+});
+
+/* ---------- Init ---------- */
+renderCart();
+</script>
+</body>
+</html>
